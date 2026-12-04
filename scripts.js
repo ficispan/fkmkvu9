@@ -4,6 +4,7 @@ const DEFAULT_PLAYERS = [
   "Bartoš",
   "Čičatka",
   "Čuvara",
+  "David",
   "Dvorský",
   "Gálik",
   "Gejdoš",
